@@ -1,6 +1,6 @@
 # LabEx Practice
 
-Hands-on practice on [LabEx](https://labex.io) — virtual machines, guided labs, challenges and skill trees.
+Hands-on practice on [LabEx](https://labex.io) - virtual machines, guided labs, challenges and skill trees.
 
 **Profile:** [labex.io/u/ilya-35788371](https://labex.io/u/ilya-35788371)  
 **Username:** Buregonitel
