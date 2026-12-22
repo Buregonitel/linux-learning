@@ -12,19 +12,19 @@
 
 ## Skill Trees Detail
 
-### Linux — 55/86 (64%)
+### Linux - 55/86 (64%)
 Primary focus. Strong progress in core Linux administration.
 
-### Red Hat Enterprise Linux — 55/86 (64%)
+### Red Hat Enterprise Linux - 55/86 (64%)
 Same skill set as Linux path (shared skills).
 
-### Cybersecurity Engineer — 55/174 (32%)
+### Cybersecurity Engineer - 55/174 (32%)
 Partial progress, overlapping with Linux skills.
 
-### DevOps / DevOps Engineer — 63/423 (15%)
+### DevOps / DevOps Engineer - 63/423 (15%)
 Early stage. Skills mostly coming from Linux side.
 
-### Shell — 8/39 (21%)
+### Shell - 8/39 (21%)
 Basic shell skills acquired.
 
 ### Not started yet
